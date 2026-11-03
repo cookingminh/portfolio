@@ -99,7 +99,7 @@ const projects = [
         stack: [{ name: "C++" }, { name: "OOP" }, { name: "Singleton Pattern" }, { name: "2D Animation" }, { name: "Sprite Sheets" }],
         image: "/assets/work/somi_adventure.png",
         live: "",
-        github: "https://github.com/nhatminhhatesyou/somi_adventure/",
+        github: "https://github.com/cookingminh/somi_adventure/",
     },
     {
         type: "Software Engineering",
@@ -111,8 +111,8 @@ const projects = [
         image: "/assets/work/ODS_fe.png",
         live: "",
         github: [
-            { label: "Frontend repository", url: "https://github.com/nhatminhhatesyou/oops-dance_fe" },
-            { label: "Backend repository", url: "https://github.com/nhatminhhatesyou/oops-dance_be" },
+            { label: "Frontend repository", url: "https://github.com/cookingminh/oops-dance_fe" },
+            { label: "Backend repository", url: "https://github.com/cookingminh/oops-dance_be" },
         ],
     },
     {
@@ -124,7 +124,7 @@ const projects = [
         stack: [{ name: "Python" }, { name: "Jupyter Notebook" }, { name: "scikit-learn" }, { name: "Pandas" }, { name: "Matplotlib" }],
         image: "/assets/work/rmit.png",
         live: "",
-        github: "https://github.com/nhatminhhatesyou/practicle_DS_A2",
+        github: "https://github.com/cookingminh/practicle_DS_A2",
     },
     {
         type: "Data Science",
@@ -135,7 +135,7 @@ const projects = [
         stack: [{ name: "Python" }, { name: "Jupyter Notebook" }, { name: "NumPy" }, { name: "Pandas" }, { name: "Matplotlib" }],
         image: "/assets/work/rmit.png",
         live: "",
-        github: "https://github.com/nhatminhhatesyou/practicle_DS_A3",
+        github: "https://github.com/cookingminh/practicle_DS_A3",
     },
 ]
 
