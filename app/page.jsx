@@ -14,17 +14,17 @@ const Home = () => {
         <div className="flex flex-col xl:flex-row items-center justify-between xl:pt-8 xl:pb-24">
           {/* text */}
           <div className="text-center xl:text-left order-2 xl:order-none">
-            <span className="text-xl">Software Developer</span>
+            <span className="text-xl">Software Developer | Research Assistant</span>
             <h1 className="h1 mb-6">
               Hello I'm <br /> <span className="text-accent">Leo Pham</span>
             </h1>
             <p className="max-w-[500px] mb-9 text-white/80">
-              I’m a software developer growing into an AI Engineer who loves building smart, practical systems that make life easier.
-              Always exploring new ideas and open to meaningful projects that combine AI, data, and good design.
+              Master of AI student at RMIT and Computer Engineering graduate who builds Python data and AI tools.
+              As a Research Assistant at VinUniversity's Smart Health Center, I take tools from prototype to deployment with benchmarked accuracy.
             </p>
             {/* btn and socials */}
             <div className="flex flex-col xl:flex-row items-center gap-8">
-              <Link href="https://docs.google.com/document/d/1fk6Kn6tiilrkLtjkCeEVGJ_5D5IfWPaE/export?format=pdf" target="_blank">
+              <Link href="/Leo-Pham-CV.pdf" target="_blank">
                 <Button variant="outline" size='lg' className="uppercase flex items-center gap-2">
                   <span>Download CV</span>
                   <FiDownload className="text-xl" />

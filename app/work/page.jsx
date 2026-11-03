@@ -17,44 +17,66 @@ import WorkSliderBtns from "@/components/ui/WorkSliderBtns"
 
 const projects = [
     {
-        type: "Web dev",
-        category: "frontend",
-        title: "Opps! dance studio",
+        type: "Bioinformatics",
+        category: "research",
+        title: "ViraLift",
         description:
-            "Crafted an interactive and responsive frontend with React.js, Tailwind CSS, and NextUI for managing dance studio bookings and schedules.",
-        stack: [{ name: "Html 5" }, { name: "Scss" }, { name: "React.js" }, { name: "NextUI" }, { name: "Tailwind.css" }],
-        image: "/assets/work/ODS_fe.png",
+            "Reference-guided viral annotation-transfer tool for the Farm2Vet project. A Python pipeline (NCBI Entrez crawler, protein-guided tblastn lifting with 8 boundary-rescue mechanisms) with an LLM-assisted, human-in-the-loop gene-alias step. Reached 99.75–99.83% coordinate accuracy across 3 swine viruses (~2,900 genes), matching or outperforming LiftOn, Liftoff and GATU.",
+        stack: [{ name: "Python" }, { name: "NCBI Entrez" }, { name: "tblastn" }, { name: "LLM" }, { name: "Streamlit" }, { name: "Docker" }],
+        image: "",
         live: "",
-        github: "https://github.com/nhatminhhatesyou/oops-dance_fe",
+        github: "https://github.com/cookingminh/viralift",
     },
     {
-        type: "Web dev",
-        category: "backend",
-        title: "Opps! dance studio",
+        type: ["AI", "Software Engineering"],
+        category: "full stack AI",
+        title: "Scholarship Navigator",
         description:
-            "Designed and implemented the backend system with Django and MySQL to manage user roles, bookings, and payments. Developed RESTful APIs for admins, instructors, and students, integrated Celery for background tasks like booking approvals and email notifications.",
-        stack: [{ name: "MySQL" }, { name: "DJango" }, { name: "Celery" }],
-        image: "/assets/work/ODS_fe.png",
+            "Capstone for Spectrum Tuition: an LLM academic advisor with rule-first routing, a tool catalogue and RAG grounding, while a deterministic engine decides eligibility and match scores. Shipped on Supabase/Postgres with Deno edge functions, RLS and a sanitizer that blocks invented AI text. Recognised by Spectrum Tuition for its UX/UI design.",
+        stack: [{ name: "OpenAI API" }, { name: "RAG" }, { name: "Supabase" }, { name: "Postgres" }, { name: "Deno" }],
+        image: "",
         live: "",
-        github: "https://github.com/nhatminhhatesyou/oops-dance_be",
+        github: "",
     },
     {
-        type: "Game",
-        category: "game",
-        title: "Somi's Adventure",
+        type: "AI",
+        category: "NLP",
+        title: "Meme Persuasion Detector",
         description:
-            "A mini-game built with a custom C++ game framework. Features game logic with Singleton pattern and OOP, plus 2D animations for dynamic backgrounds and character sprites.",
-        stack: [{ name: "C++" }, { name: "OOP" }, { name: "Singleton Pattern" }, { name: "2D Animation" }, { name: "Sprite Sheets" }],
-        image: "/assets/work/somi_adventure.png",
+            "Fine-tuned DeBERTa-v3 with two self-built heads (label-wise attention and token-level span tagging) to detect 20 persuasion techniques in meme text and highlight the words responsible. 0.53 micro-F1 and 0.45 span-F1 on a held-out test set, 62 ms per meme on a single T4 GPU, with political bias, calibration and explainability audits.",
+        stack: [{ name: "PyTorch" }, { name: "DeBERTa-v3" }, { name: "Hugging Face" }],
+        image: "",
         live: "",
-        github: "https://github.com/nhatminhhatesyou/somi_adventure/",
+        github: "",
+    },
+    {
+        type: "AI",
+        category: "computer vision",
+        title: "Drone Gesture Recognition",
+        description:
+            "Multi-frame CNN video classifier: a shared ImageNet-pretrained ResNet-18 over 5 frames plus a fusion head to classify 13 drone-marshalling gestures. Evaluated on an unseen subject to avoid leakage: 82.5% accuracy, 0.77 macro-F1, ~137 ms per sample on CPU.",
+        stack: [{ name: "PyTorch" }, { name: "ResNet-18" }, { name: "CNN" }],
+        image: "",
+        live: "",
+        github: "",
+    },
+    {
+        type: "Bioinformatics",
+        category: "research",
+        title: "Primer Analyzer",
+        description:
+            "Dockerized CLI tool that automates quality screening of DNA primers used in PCR genetic testing. Matched an industry-standard benchmark tool with near-zero error, enabling reliable large-scale primer validation for the Farm2Vet lab.",
+        stack: [{ name: "Python" }, { name: "CLI" }, { name: "Docker" }, { name: "pytest" }],
+        image: "",
+        live: "",
+        github: "https://github.com/cookingminh/primer-analyzer",
     },
     {
         type: "Data Science",
-        category: "course",
-        title: "Big Data",
+        category: "big data",
+        title: "Web User Data Pipeline",
         description:
-            "Built a real-time pipeline using Kafka producers and Spark Streaming to ingest, process, and store review data, then visualized with Elasticsearch and Kibana dashboards.",
+            "Real-time data pipeline using Kafka and Spark Streaming to process checkout data and index results in Elasticsearch. Used HDFS and Cassandra for distributed storage and built Kibana dashboards to analyse user behaviour and transaction patterns.",
         stack: [
             { name: "Kafka" },
             { name: "Spark Streaming" },
@@ -67,6 +89,31 @@ const projects = [
         image: "/assets/work/big_data.png",
         live: "",
         github: "https://github.com/just-NPT/big_data_btl/",
+    },
+    {
+        type: "Game",
+        category: "game",
+        title: "Somi's Adventure",
+        description:
+            "Gameloft internship mini-game built on a provided C++ framework. Features game logic with the Singleton pattern and OOP, plus 2D animations for moving backgrounds and character sprites.",
+        stack: [{ name: "C++" }, { name: "OOP" }, { name: "Singleton Pattern" }, { name: "2D Animation" }, { name: "Sprite Sheets" }],
+        image: "/assets/work/somi_adventure.png",
+        live: "",
+        github: "https://github.com/nhatminhhatesyou/somi_adventure/",
+    },
+    {
+        type: "Software Engineering",
+        category: "full stack",
+        title: "Oops! Dance Studio",
+        description:
+            "End-to-end booking platform for a dance studio. A responsive React.js frontend (Tailwind CSS, NextUI) for managing bookings and schedules, backed by Django REST APIs on MySQL that handle user roles, bookings and payments for admins, instructors and students. Celery runs background jobs such as booking approvals and email notifications.",
+        stack: [{ name: "React.js" }, { name: "Tailwind.css" }, { name: "NextUI" }, { name: "Django REST" }, { name: "MySQL" }, { name: "Celery" }],
+        image: "/assets/work/ODS_fe.png",
+        live: "",
+        github: [
+            { label: "Frontend repository", url: "https://github.com/nhatminhhatesyou/oops-dance_fe" },
+            { label: "Backend repository", url: "https://github.com/nhatminhhatesyou/oops-dance_be" },
+        ],
     },
     {
         type: "Data Science",
@@ -99,15 +146,15 @@ const Work = () => {
     // slide index inside filtered list
     const [activeIndex, setActiveIndex] = useState(0)
 
-    // options from data
+    // options from data (a project can belong to several types)
     const types = useMemo(() => {
-        return ["All", ...Array.from(new Set(projects.map((p) => p.type)))]
+        return ["All", ...Array.from(new Set(projects.flatMap((p) => [].concat(p.type))))]
     }, [])
 
     // filtered projects
     const filteredProjects = useMemo(() => {
         if (selectedType === "All") return projects
-        return projects.filter((p) => p.type === selectedType)
+        return projects.filter((p) => [].concat(p.type).includes(selectedType))
     }, [selectedType])
 
     // reset slide when changing filter
@@ -120,6 +167,13 @@ const Work = () => {
 
     // auto number based on filtered order
     const displayNum = String(activeIndex + 1).padStart(2, "0")
+
+    // github can be a single url or a list of { label, url }
+    const repos = Array.isArray(project?.github)
+        ? project.github
+        : project?.github
+            ? [{ label: "Github repository", url: project.github }]
+            : []
 
     const handleSlideChange = (swiper) => {
         setActiveIndex(swiper.activeIndex)
@@ -242,18 +296,24 @@ const Work = () => {
                             {/* buttons */}
                             <div className="flex items-center gap-4">
                                 {/* github project button */}
-                                <Link href={project?.github || "#"} target="_blank">
-                                    <TooltipProvider delayDuration={100}>
-                                        <Tooltip>
-                                            <TooltipTrigger className="w-[70px] h-[70px] rounded-full bg-white/5 flex justify-center items-center group">
-                                                <BsGithub className="text-white text-3xl group-hover:text-accent" />
-                                            </TooltipTrigger>
-                                            <TooltipContent>
-                                                <p>Github repository</p>
-                                            </TooltipContent>
-                                        </Tooltip>
-                                    </TooltipProvider>
-                                </Link>
+                                {repos.length > 0 ? (
+                                    repos.map((repo) => (
+                                        <Link key={repo.url} href={repo.url} target="_blank">
+                                            <TooltipProvider delayDuration={100}>
+                                                <Tooltip>
+                                                    <TooltipTrigger className="w-[70px] h-[70px] rounded-full bg-white/5 flex justify-center items-center group">
+                                                        <BsGithub className="text-white text-3xl group-hover:text-accent" />
+                                                    </TooltipTrigger>
+                                                    <TooltipContent>
+                                                        <p>{repo.label}</p>
+                                                    </TooltipContent>
+                                                </Tooltip>
+                                            </TooltipProvider>
+                                        </Link>
+                                    ))
+                                ) : (
+                                    <span className="text-white/40">Private repository</span>
+                                )}
                             </div>
                         </div>
                     </div>
@@ -261,6 +321,7 @@ const Work = () => {
                     {/* Images */}
                     <div className="w-full xl:w-[50%]">
                         <Swiper
+                            key={selectedType}
                             spaceBetween={30}
                             slidesPerView={1}
                             className="xl:h-[520px] mb-12 gap-2"
@@ -274,7 +335,15 @@ const Work = () => {
 
                                         {/* image */}
                                         <div className="relative h-full w-full">
-                                            <Image src={p.image} fill className="object-cover rounded-2xl" alt={p.title} />
+                                            {p.image ? (
+                                                <Image src={p.image} fill className="object-cover rounded-2xl" alt={p.title} />
+                                            ) : (
+                                                // placeholder until a screenshot is added
+                                                <div className="h-full w-full rounded-2xl bg-[#232329] border border-white/10 flex flex-col justify-center items-center gap-4 px-10 text-center">
+                                                    <span className="text-accent uppercase tracking-widest text-sm">{[].concat(p.type).join(" · ")}</span>
+                                                    <span className="text-4xl xl:text-5xl font-extrabold">{p.title}</span>
+                                                </div>
+                                            )}
                                         </div>
                                     </div>
                                 </SwiperSlide>

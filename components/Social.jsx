@@ -1,11 +1,9 @@
 import Link from "next/link"
-import { FaGithub, FaLinkedinIn, FaTwitter, FaInstagram } from "react-icons/fa"
+import { FaGithub, FaLinkedinIn } from "react-icons/fa"
 
 const socials = [
-    { icon: <FaGithub />, path: "https://github.com/nhatminhhatesyou/" },
-    { icon: <FaLinkedinIn />, path: "https://www.linkedin.com/in/nhat-minh-pham-dbp/" },
-    // { icon: <FaTwitter />, path: "" },
-    { icon: <FaInstagram />, path: "https://www.instagram.com/caiquanquegizay_/" },
+    { icon: <FaGithub />, path: "https://github.com/cookingminh" },
+    { icon: <FaLinkedinIn />, path: "https://www.linkedin.com/in/minh-leo-pham" },
 ]
 
 const Social = ({ containerStyles, iconStyles }) => {

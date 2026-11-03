@@ -7,29 +7,22 @@ import { motion } from "framer-motion"
 const services = [
     {
         num: '01',
-        title: "Web Development",
-        description: "I exel at crafting elegant digital experiences and I am proficient in various programming languages and technologies.",
-        href: ""
+        title: "AI Engineering",
+        description: "LLM products with rule-first routing, tool catalogues and RAG grounding, plus deep learning models in PyTorch for NLP and vision, evaluated honestly and built to run locally.",
+        href: "/work"
     },
     {
         num: '02',
-        title: "Data Engineer",
-        description: "I exel at crafting elegant digital experiences and I am proficient in various programming languages and technologies.",
-        href: ""
+        title: "Data Pipelines",
+        description: "Real-time and batch pipelines with Kafka, Spark Streaming, HDFS and Cassandra, indexed into Elasticsearch with Kibana dashboards that surface user behaviour.",
+        href: "/work"
     },
     {
         num: '03',
-        title: "AI Engineer",
-        description: "I exel at crafting elegant digital experiences and I am proficient in various programming languages and technologies.",
-        href: ""
+        title: "Research Tooling",
+        description: "Turning lab workflows into benchmarked, reproducible tools (Python pipelines shipped as a CLI, Streamlit UI and Docker image) for computational genomics research.",
+        href: "/work"
     },
-    {
-        num: '04',
-        title: "Game Developer",
-        description: "I exel at crafting elegant digital experiences and I am proficient in various programming languages and technologies.",
-        href: ""
-    },
-
 ]
 
 const Services = () => {
@@ -42,7 +35,7 @@ const Services = () => {
                         opacity: 1,
                         transition: { delay: 1.5, duration: 0.4, ease: "easeIn" }
                     }}
-                    className="grid grid-cols-1 md:grid-cols-2 gap-[60px]"
+                    className="grid grid-cols-1 xl:grid-cols-3 gap-[60px]"
                 >
                     {services.map((service, index) => {
                         return (

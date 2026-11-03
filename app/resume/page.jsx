@@ -1,22 +1,30 @@
 "use client"
 
 import {
-    FaHtml5,
-    FaCss3,
+    FaJava,
     FaJs,
     FaReact,
-    FaFigma,
-    FaNodeJs,
+    FaDocker,
+    FaGitAlt,
 } from "react-icons/fa"
 import {
+    SiPython,
+    SiCplusplus,
+    SiPytorch,
+    SiTensorflow,
+    SiHuggingface,
+    SiApachekafka,
+    SiApachespark,
+    SiStreamlit,
+    SiPandas,
+    SiDjango,
     SiTailwindcss,
-    SiNextdotjs
 } from "react-icons/si"
 
 //about data
 const about = {
     title: "About me",
-    description: "Hi, I’m Leo Pham — currently a student pursuing a Master’s in Artificial Intelligence. I’m Vietnamese, currently based in Australia, and open to freelance opportunities. I enjoy learning new technologies and turning ideas into impactful digital products. Fluent in English and Vietnamese.",
+    description: "Hi, I’m Leo Pham — a Master of AI student at RMIT (graduating 11/2026) and Computer Engineering graduate based in Melbourne. I build Python data and AI tools and take them from prototype to deployment (CLI, Streamlit, Docker) with benchmarked accuracy, and I’m aiming to grow into an AI Engineer.",
     info: [
         {
             fieldName: "Name",
@@ -24,15 +32,11 @@ const about = {
         },
         {
             fieldName: "Phone",
-            fieldValue: "(+61)450 362 292",
+            fieldValue: "(+61) 450 362 292",
         },
-        // {
-        //     fieldName: "Experience",
-        //     fieldValue: "4+ Years",
-        // },
         {
-            fieldName: "Facebook",
-            fieldValue: "Nhat Minh",
+            fieldName: "Location",
+            fieldValue: "Melbourne, VIC",
         },
         {
             fieldName: "Nationality",
@@ -43,12 +47,16 @@ const about = {
             fieldValue: "minh.pn040401@gmail.com",
         },
         {
-            fieldName: "Freelance",
-            fieldValue: "Available",
+            fieldName: "Open to",
+            fieldValue: "AI Engineer roles",
         },
         {
             fieldName: "Languages",
             fieldValue: "English, Vietnamese",
+        },
+        {
+            fieldName: "IELTS",
+            fieldValue: "7.0 Overall",
         },
     ]
 }
@@ -56,17 +64,22 @@ const about = {
 const experience = {
     icon: '',
     title: 'My experience',
-    description: 'I have hands-on experience in game development and full-stack web. I enjoy turning ideas into real, usable products and love learning new technologies along the way.',
+    description: 'From LLM-powered products to computational genomics research, I build AI and data tools and ship them to the people who use them.',
     items: [
         {
-            company: 'Gameloft',
-            position: 'Intern',
-            duration: 'Summer 2024'
+            company: 'Scholarship Navigator · Spectrum Tuition',
+            position: 'Software Engineer (Capstone)',
+            duration: '08/2026 – Present'
         },
         {
-            company: 'Oops! Dance Studio',
-            position: 'Web Developer',
-            duration: '2024'
+            company: 'VinUniversity – Smart Health Center',
+            position: 'Research Assistant · Farm2Vet',
+            duration: '03/2026 – Present'
+        },
+        {
+            company: 'Gameloft',
+            position: 'Game Development Intern',
+            duration: '07/2022 – 08/2022'
         },
     ]
 }
@@ -75,17 +88,17 @@ const experience = {
 const education = {
     icon: '',
     title: 'My education',
-    description: 'I hold a Bachelor’s degree in Computer Engineering from Hanoi University of Science and Technology, one of the top-ranked technical universities in Vietnam. I’m currently pursuing a Master’s in Artificial Intelligence at RMIT, where I’m deepening my knowledge in AI, machine learning, and real-world applications.',
+    description: 'I’m completing a Master of Artificial Intelligence at RMIT University (coursework: Deep Learning, Computational ML (HD), Data Mining (HD), AI). I hold a Bachelor of Computer Engineering from Hanoi University of Science and Technology, the top-ranked Computer Science and Engineering institution in Vietnam.',
     items: [
+        {
+            institution: 'RMIT University',
+            degree: 'Master of Artificial Intelligence',
+            duration: '2025 – 11/2026'
+        },
         {
             institution: 'Hanoi University of Science and Technology',
             degree: 'Bachelor of Computer Engineering',
-            duration: '2019-2024'
-        },
-        {
-            institution: 'Royal Melbourne Institute of Technology',
-            degree: 'Master of Artificial Intelligence',
-            duration: '2025-2027'
+            duration: '2019 – 07/2024'
         },
     ]
 }
@@ -93,39 +106,71 @@ const education = {
 //skills data
 const skills = {
     title: "My skills",
-    description: 'I exel at crafting elegant digital experiences and I am proficient in various programming languages and technologies.',
+    description: 'Python-first, with hands-on deep learning in PyTorch (NLP, vision), big data tooling, and the web stack to put models in front of users.',
     skillList: [
         {
-            icon: <FaHtml5 />,
-            name: "html 5",
+            icon: <FaGitAlt />,
+            name: "git",
         },
         {
-            icon: <FaCss3 />,
-            name: "css 3",
+            icon: <FaDocker />,
+            name: "docker",
+        },
+        {
+            icon: <SiPython />,
+            name: "python",
+        },
+        {
+            icon: <SiCplusplus />,
+            name: "c++",
+        },
+        {
+            icon: <FaJava />,
+            name: "java",
         },
         {
             icon: <FaJs />,
             name: "javascript",
         },
         {
+            icon: <SiPytorch />,
+            name: "pytorch",
+        },
+        {
+            icon: <SiTensorflow />,
+            name: "tensorflow",
+        },
+        {
+            icon: <SiHuggingface />,
+            name: "hugging face transformers",
+        },
+        {
+            icon: <SiPandas />,
+            name: "pandas",
+        },
+        {
+            icon: <SiApachekafka />,
+            name: "kafka",
+        },
+        {
+            icon: <SiApachespark />,
+            name: "spark streaming",
+        },
+        {
+            icon: <SiStreamlit />,
+            name: "streamlit",
+        },
+        {
             icon: <FaReact />,
             name: "react.js",
         },
         {
-            icon: <SiNextdotjs />,
-            name: "next.js",
+            icon: <SiDjango />,
+            name: "django",
         },
         {
             icon: <SiTailwindcss />,
             name: "tailwind.css",
-        },
-        {
-            icon: <FaNodeJs />,
-            name: "node.js",
-        },
-        {
-            icon: <FaFigma />,
-            name: "figma",
         },
     ]
 }
@@ -241,11 +286,11 @@ const Resume = () => {
                             <div className="flex flex-col gap-[30px]">
                                 <h3 className="text-4xl font-bold">{about.title}</h3>
                                 <p className="max-w-[600px] text-white/60 mx-auto xl:mx-0">{about.description}</p>
-                                <ul className="grid grid-cols-1 xl:grid-cols-2 gap-y-6 max-w-[620px] mx-auto xl:mx-0">
+                                <ul className="grid grid-cols-1 xl:grid-cols-2 gap-x-8 gap-y-6 max-w-[760px] mx-auto xl:mx-0">
                                     {about.info.map((item, index) => {
                                         return (
                                             <li key={index} className="flex items-center justify-center xl:justify-start gap-4">
-                                                <span className="text-white/60">{item.fieldName}</span>
+                                                <span className="text-white/60 whitespace-nowrap">{item.fieldName}</span>
                                                 <span className="text-xl">{item.fieldValue}</span>
                                             </li>
                                         )

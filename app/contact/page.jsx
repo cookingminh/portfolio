@@ -13,7 +13,8 @@ import {
     SelectValue
 } from "@/components/ui/select"
 
-import { FaPhoneAlt, FaEnvelope, FaMapMarkerAlt } from "react-icons/fa"
+import { FaPhoneAlt, FaEnvelope, FaMapMarkerAlt, FaLinkedinIn, FaGithub } from "react-icons/fa"
+import Link from "next/link"
 
 const info = [
     {
@@ -24,12 +25,25 @@ const info = [
     {
         icon: <FaEnvelope />,
         title: "Email",
-        description: "minh.pn040401@gmail.com"
+        description: "minh.pn040401@gmail.com",
+        href: "mailto:minh.pn040401@gmail.com"
     },
     {
         icon: <FaMapMarkerAlt />,
-        title: "Address",
-        description: "80 A'Beckett Street, Melbourne VIC 3000"
+        title: "Location",
+        description: "Melbourne, VIC 3056"
+    },
+    {
+        icon: <FaLinkedinIn />,
+        title: "LinkedIn",
+        description: "linkedin.com/in/minh-leo-pham",
+        href: "https://www.linkedin.com/in/minh-leo-pham"
+    },
+    {
+        icon: <FaGithub />,
+        title: "GitHub",
+        description: "github.com/cookingminh",
+        href: "https://github.com/cookingminh"
     },
 ]
 
@@ -95,7 +109,13 @@ const Contact = () => {
                                         </div>
                                         <div className="flex-1">
                                             <p className="text-white/60">{item.title}</p>
-                                            <h3 className="text-xl">{item.description}</h3>
+                                            {item.href ? (
+                                                <Link href={item.href} target="_blank" className="text-xl hover:text-accent transition-all">
+                                                    {item.description}
+                                                </Link>
+                                            ) : (
+                                                <h3 className="text-xl">{item.description}</h3>
+                                            )}
                                         </div>
                                     </li>
                                 )
