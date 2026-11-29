@@ -8,13 +8,13 @@ const services = [
     {
         num: '01',
         title: "AI Engineering",
-        description: "LLM products with rule-first routing, tool catalogues and RAG grounding, plus deep learning models in PyTorch for NLP and vision, evaluated honestly and built to run locally.",
+        description: "Tool-using AI agents that act on live data: planning, scoped tool calling, RAG and handoff to people, on Amazon Bedrock or the OpenAI API and measured with evaluation harnesses. Plus deep learning in PyTorch for NLP and vision.",
         href: "/work"
     },
     {
         num: '02',
-        title: "Data Pipelines",
-        description: "Real-time and batch pipelines with Kafka, Spark Streaming, HDFS and Cassandra, indexed into Elasticsearch with Kibana dashboards that surface user behaviour.",
+        title: "Full-Stack Development",
+        description: "Production web apps in React and Supabase/Postgres with row-level security, Stripe payments and CRM integrations, tested in CI with GitHub Actions, with serverless AWS backends (Lambda, API Gateway) defined as code.",
         href: "/work"
     },
     {

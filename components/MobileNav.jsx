@@ -48,7 +48,7 @@ const MobileNav = () => {
                 <nav className="flex flex-col justify-center items-center gap-8">
                     {links.map((link, index) => {
                         return (
-                            <Link href={link.path} key={index} className={`${link.path === pathname && "text-accent border-b-2 border-accent"} text-xl capitalize hover:text-accent`}>
+                            <Link href={link.path} key={index} className={`${(link.path === "/" ? pathname === "/" : pathname.startsWith(link.path)) && "text-accent border-b-2 border-accent"} text-xl capitalize hover:text-accent`}>
                                 {link.name}
                             </Link>
                         )

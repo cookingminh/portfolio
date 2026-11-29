@@ -25,6 +25,7 @@ const projects = [
         stack: [{ name: "React.js" }, { name: "Supabase" }, { name: "AWS Lambda" }, { name: "Amazon Bedrock" }, { name: "RAG" }, { name: "AWS SAM" }, { name: "GitHub Actions" }],
         image: "/assets/work/ODS_fe.png",
         live: "",
+        caseStudy: "/work/oops",
         github: "https://github.com/cookingminh/oops-dance-studio",
     },
     {
@@ -50,28 +51,6 @@ const projects = [
         github: "https://github.com/cookingminh/viralift",
     },
     {
-        type: "AI",
-        category: "NLP",
-        title: "Meme Persuasion Detector",
-        description:
-            "Fine-tuned DeBERTa-v3 with two self-built heads (label-wise attention and token-level span tagging) to detect 20 persuasion techniques in meme text and highlight the words responsible. 0.53 micro-F1 and 0.45 span-F1 on a held-out test set, 62 ms per meme on a single T4 GPU, with political bias, calibration and explainability audits.",
-        stack: [{ name: "PyTorch" }, { name: "DeBERTa-v3" }, { name: "Hugging Face" }],
-        image: "",
-        live: "",
-        github: "",
-    },
-    {
-        type: "AI",
-        category: "computer vision",
-        title: "Drone Gesture Recognition",
-        description:
-            "Multi-frame CNN video classifier: a shared ImageNet-pretrained ResNet-18 over 5 frames plus a fusion head to classify 13 drone-marshalling gestures. Evaluated on an unseen subject to avoid leakage: 82.5% accuracy, 0.77 macro-F1, ~137 ms per sample on CPU.",
-        stack: [{ name: "PyTorch" }, { name: "ResNet-18" }, { name: "CNN" }],
-        image: "",
-        live: "",
-        github: "",
-    },
-    {
         type: "Bioinformatics",
         category: "research",
         title: "Primer Analyzer",
@@ -83,8 +62,41 @@ const projects = [
         github: "https://github.com/cookingminh/primer-analyzer",
     },
     {
-        type: "Data Science",
-        category: "big data",
+        type: "Game",
+        category: "game",
+        title: "Somi's Adventure",
+        description:
+            "Gameloft internship mini-game built on a provided C++ framework. Features game logic with the Singleton pattern and OOP, plus 2D animations for moving backgrounds and character sprites.",
+        stack: [{ name: "C++" }, { name: "OOP" }, { name: "Singleton Pattern" }, { name: "2D Animation" }, { name: "Sprite Sheets" }],
+        image: "/assets/work/somi_adventure.png",
+        live: "",
+        github: "https://github.com/cookingminh/somi_adventure/",
+    },
+    {
+        type: ["AI", "Coursework"],
+        category: "NLP coursework",
+        title: "Meme Persuasion Detector",
+        description:
+            "Fine-tuned DeBERTa-v3 with two self-built heads (label-wise attention and token-level span tagging) to detect 20 persuasion techniques in meme text and highlight the words responsible. 0.53 micro-F1 and 0.45 span-F1 on a held-out test set, 62 ms per meme on a single T4 GPU, with political bias, calibration and explainability audits.",
+        stack: [{ name: "PyTorch" }, { name: "DeBERTa-v3" }, { name: "Hugging Face" }],
+        image: "",
+        live: "",
+        github: "",
+    },
+    {
+        type: ["AI", "Coursework"],
+        category: "computer vision coursework",
+        title: "Drone Gesture Recognition",
+        description:
+            "Multi-frame CNN video classifier: a shared ImageNet-pretrained ResNet-18 over 5 frames plus a fusion head to classify 13 drone-marshalling gestures. Evaluated on an unseen subject to avoid leakage: 82.5% accuracy, 0.77 macro-F1, ~137 ms per sample on CPU.",
+        stack: [{ name: "PyTorch" }, { name: "ResNet-18" }, { name: "CNN" }],
+        image: "",
+        live: "",
+        github: "",
+    },
+    {
+        type: ["Coursework", "Data Science"],
+        category: "big data coursework",
         title: "Web User Data Pipeline",
         description:
             "Real-time data pipeline using Kafka and Spark Streaming to process checkout data and index results in Elasticsearch. Used HDFS and Cassandra for distributed storage and built Kibana dashboards to analyse user behaviour and transaction patterns.",
@@ -102,19 +114,8 @@ const projects = [
         github: "https://github.com/just-NPT/big_data_btl/",
     },
     {
-        type: "Game",
-        category: "game",
-        title: "Somi's Adventure",
-        description:
-            "Gameloft internship mini-game built on a provided C++ framework. Features game logic with the Singleton pattern and OOP, plus 2D animations for moving backgrounds and character sprites.",
-        stack: [{ name: "C++" }, { name: "OOP" }, { name: "Singleton Pattern" }, { name: "2D Animation" }, { name: "Sprite Sheets" }],
-        image: "/assets/work/somi_adventure.png",
-        live: "",
-        github: "https://github.com/cookingminh/somi_adventure/",
-    },
-    {
-        type: "Data Science",
-        category: "course",
+        type: ["Coursework", "Data Science"],
+        category: "data science coursework",
         title: "Practical Data Modelling",
         description:
             "Developed a full data science workflow using Python and Jupyter Notebook for classification and clustering tasks. Included data cleaning, feature exploration, building models, and evaluating performance.",
@@ -124,8 +125,8 @@ const projects = [
         github: "https://github.com/cookingminh/practicle_DS_A2",
     },
     {
-        type: "Data Science",
-        category: "course",
+        type: ["Coursework", "Data Science"],
+        category: "data science coursework",
         title: "Recommender System",
         description:
             "Implemented five recommendation algorithms in Python to predict user-item ratings: user average, item average, User KNN, Item KNN, and a hybrid User-Item KNN. Compared their performance, optimized hyperparameters, and presented critical analysis on accuracy and efficiency.",
@@ -292,6 +293,15 @@ const Work = () => {
 
                             {/* buttons */}
                             <div className="flex items-center gap-4">
+                                {/* case study button */}
+                                {project?.caseStudy && (
+                                    <Link
+                                        href={project.caseStudy}
+                                        className="h-[52px] px-6 rounded-full bg-accent hover:bg-accent-hover text-primary font-semibold flex items-center transition"
+                                    >
+                                        Read case study →
+                                    </Link>
+                                )}
                                 {/* github project button */}
                                 {repos.length > 0 ? (
                                     repos.map((repo) => (
