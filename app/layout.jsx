@@ -13,8 +13,8 @@ const jetBrainsMono = JetBrains_Mono({
 });
 
 export const metadata = {
-  title: "Leo Pham | Software Developer & Research Assistant",
-  description: "Master of AI student at RMIT building Python data and AI tools, from prototype to deployment.",
+  title: "Leo Pham | AI Engineer & Full-Stack Developer",
+  description: "AI engineer in Melbourne building full-stack products with AI agents: AWS Bedrock, RAG, React and Supabase. Full working rights in Australia.",
 };
 
 export default function RootLayout({ children }) {

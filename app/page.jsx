@@ -14,13 +14,13 @@ const Home = () => {
         <div className="flex flex-col xl:flex-row items-center justify-between xl:pt-8 xl:pb-24">
           {/* text */}
           <div className="text-center xl:text-left order-2 xl:order-none">
-            <span className="text-xl">Software Developer | Research Assistant</span>
+            <span className="text-xl">AI Engineer | Full-Stack Developer</span>
             <h1 className="h1 mb-6">
               Hello I'm <br /> <span className="text-accent">Leo Pham</span>
             </h1>
             <p className="max-w-[500px] mb-9 text-white/80">
-              Master of AI student at RMIT and Computer Engineering graduate who builds Python data and AI tools.
-              As a Research Assistant at VinUniversity's Smart Health Center, I take tools from prototype to deployment with benchmarked accuracy.
+              AI engineer with a Master of AI from RMIT. I build full-stack products with AI agents inside them,
+              from a support assistant on AWS for a real dance studio to an LLM scholarship advisor. Full working rights in Australia.
             </p>
             {/* btn and socials */}
             <div className="flex flex-col xl:flex-row items-center gap-8">

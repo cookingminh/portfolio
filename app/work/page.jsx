@@ -17,6 +17,28 @@ import WorkSliderBtns from "@/components/ui/WorkSliderBtns"
 
 const projects = [
     {
+        type: ["AI", "Software Engineering"],
+        category: "full stack AI",
+        title: "Oops! Dance Studio",
+        description:
+            "Booking and management platform for a real dance studio in Hanoi, built and maintained since 2024 and rebuilt from Django to React + Supabase (row-level security, 1,100+ pgTAP assertions and 360+ Playwright tests in CI). Its AI support assistant runs on AWS Lambda with Claude on Amazon Bedrock: 7 tools over live bookings, RAG over staff-written articles, handoff to staff, 95% on a 28-case eval, all deployed as code with AWS SAM.",
+        stack: [{ name: "React.js" }, { name: "Supabase" }, { name: "AWS Lambda" }, { name: "Amazon Bedrock" }, { name: "RAG" }, { name: "AWS SAM" }, { name: "GitHub Actions" }],
+        image: "/assets/work/ODS_fe.png",
+        live: "",
+        github: "https://github.com/cookingminh/oops-dance-studio",
+    },
+    {
+        type: ["AI", "Software Engineering"],
+        category: "full stack AI",
+        title: "Scholarship Navigator",
+        description:
+            "Capstone for Spectrum Tuition: an LLM academic advisor with a planner, permission-scoped tool calling, memory and RAG grounding, while a deterministic engine decides eligibility and match scores. Full stack on Supabase/Postgres (Deno edge functions, RLS) with a GoHighLevel CRM integration and a Stripe payment flow, plus a sanitizer that blocks invented AI text. Recognised by Spectrum Tuition for its UX/UI design.",
+        stack: [{ name: "OpenAI API" }, { name: "RAG" }, { name: "Supabase" }, { name: "Deno" }, { name: "Stripe" }, { name: "GoHighLevel" }],
+        image: "",
+        live: "",
+        github: "",
+    },
+    {
         type: "Bioinformatics",
         category: "research",
         title: "ViraLift",
@@ -26,17 +48,6 @@ const projects = [
         image: "",
         live: "",
         github: "https://github.com/cookingminh/viralift",
-    },
-    {
-        type: ["AI", "Software Engineering"],
-        category: "full stack AI",
-        title: "Scholarship Navigator",
-        description:
-            "Capstone for Spectrum Tuition: an LLM academic advisor with rule-first routing, a tool catalogue and RAG grounding, while a deterministic engine decides eligibility and match scores. Shipped on Supabase/Postgres with Deno edge functions, RLS and a sanitizer that blocks invented AI text. Recognised by Spectrum Tuition for its UX/UI design.",
-        stack: [{ name: "OpenAI API" }, { name: "RAG" }, { name: "Supabase" }, { name: "Postgres" }, { name: "Deno" }],
-        image: "",
-        live: "",
-        github: "",
     },
     {
         type: "AI",
@@ -100,20 +111,6 @@ const projects = [
         image: "/assets/work/somi_adventure.png",
         live: "",
         github: "https://github.com/cookingminh/somi_adventure/",
-    },
-    {
-        type: "Software Engineering",
-        category: "full stack",
-        title: "Oops! Dance Studio",
-        description:
-            "End-to-end booking platform for a dance studio. A responsive React.js frontend (Tailwind CSS, NextUI) for managing bookings and schedules, backed by Django REST APIs on MySQL that handle user roles, bookings and payments for admins, instructors and students. Celery runs background jobs such as booking approvals and email notifications.",
-        stack: [{ name: "React.js" }, { name: "Tailwind.css" }, { name: "NextUI" }, { name: "Django REST" }, { name: "MySQL" }, { name: "Celery" }],
-        image: "/assets/work/ODS_fe.png",
-        live: "",
-        github: [
-            { label: "Frontend repository", url: "https://github.com/cookingminh/oops-dance_fe" },
-            { label: "Backend repository", url: "https://github.com/cookingminh/oops-dance_be" },
-        ],
     },
     {
         type: "Data Science",

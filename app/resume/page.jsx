@@ -6,6 +6,7 @@ import {
     FaReact,
     FaDocker,
     FaGitAlt,
+    FaAws,
 } from "react-icons/fa"
 import {
     SiPython,
@@ -19,12 +20,13 @@ import {
     SiPandas,
     SiDjango,
     SiTailwindcss,
+    SiSupabase,
 } from "react-icons/si"
 
 //about data
 const about = {
     title: "About me",
-    description: "Hi, I’m Leo Pham — a Master of AI student at RMIT (graduating 11/2026) and Computer Engineering graduate based in Melbourne. I build Python data and AI tools and take them from prototype to deployment (CLI, Streamlit, Docker) with benchmarked accuracy, and I’m aiming to grow into an AI Engineer.",
+    description: "Hi, I’m Leo Pham, an AI engineer in Melbourne with a Master of AI from RMIT and a Computer Engineering degree. I build full-stack products with AI agents inside them: a support assistant on AWS (Lambda, Bedrock, RAG) for a real dance studio, an LLM scholarship advisor with Stripe and GoHighLevel integrations, and benchmarked research tools for VinUniversity’s Smart Health Center, with evaluation, guardrails and least-privilege access built in.",
     info: [
         {
             fieldName: "Name",
@@ -39,6 +41,10 @@ const about = {
             fieldValue: "Melbourne, VIC",
         },
         {
+            fieldName: "Work rights",
+            fieldValue: "Full working rights",
+        },
+        {
             fieldName: "Nationality",
             fieldValue: "Vietnamese",
         },
@@ -48,7 +54,7 @@ const about = {
         },
         {
             fieldName: "Open to",
-            fieldValue: "AI Engineer roles",
+            fieldValue: "AI Engineer & Full-Stack roles",
         },
         {
             fieldName: "Languages",
@@ -66,6 +72,11 @@ const experience = {
     title: 'My experience',
     description: 'From LLM-powered products to computational genomics research, I build AI and data tools and ship them to the people who use them.',
     items: [
+        {
+            company: 'Oops Dance Studio (freelance)',
+            position: 'Full-Stack & AI Developer',
+            duration: '08/2024 – Present'
+        },
         {
             company: 'Scholarship Navigator · Spectrum Tuition',
             position: 'Software Engineer (Capstone)',
@@ -163,6 +174,14 @@ const skills = {
         {
             icon: <FaReact />,
             name: "react.js",
+        },
+        {
+            icon: <SiSupabase />,
+            name: "supabase",
+        },
+        {
+            icon: <FaAws />,
+            name: "aws",
         },
         {
             icon: <SiDjango />,
