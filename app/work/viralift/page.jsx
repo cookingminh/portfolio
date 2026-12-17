@@ -65,6 +65,14 @@ const desktop = [
     { title: "Shipped to the lab", body: "Installed by the Farm2Vet team at VinUniversity's Smart Health Center. In-app feedback sends a bug report, alias request or idea with a screenshot; sequences never leave the machine." },
 ]
 
+const lab = [
+    "Worked with the lab remotely: took tasks from the Farm2Vet team, delivered them on my own schedule, and walked through the results in regular review meetings.",
+    "Built from their feedback. The people using the tool are biologists, not engineers, so what they flagged after each run set the next thing to fix — the in-app feedback form exists for exactly that.",
+    "Learned the domain rather than treating the records as strings: genome organisation, ORFs and polyprotein processing, ribosomal frameshifts, codon conventions, and how BLAST behaves between lineages.",
+    "Researching and writing it up: designing the validation, running the comparisons, and drafting the manuscript now in preparation.",
+    "The lab recognised the results, and the work grew from a one-off script into the tool they install and run themselves.",
+]
+
 const stack = [
     "Python", "FastAPI", "Biopython", "NCBI BLAST+ (tblastn)", "NCBI Entrez", "React", "Vite",
     "Tauri", "Rust", "PyInstaller", "pytest", "Playwright", "GitHub Actions", "Docker", "OpenAI API",
@@ -298,6 +306,17 @@ const ViraLiftCaseStudy = () => {
                             </div>
                         ))}
                     </div>
+                </Section>
+
+                <Section eyebrow="Collaboration" title="Working with the lab">
+                    <ul className="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-4">
+                        {lab.map((item) => (
+                            <li key={item} className="flex gap-3 text-white/70">
+                                <span className="text-accent mt-[2px]">▹</span>
+                                <span>{item}</span>
+                            </li>
+                        ))}
+                    </ul>
                 </Section>
 
                 <Section eyebrow="Stack" title="Built with">
