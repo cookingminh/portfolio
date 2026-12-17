@@ -24,7 +24,7 @@ const projects = [
         description:
             "Booking and management platform for a real dance studio in Hanoi, built and maintained since 2024 and rebuilt from Django to React + Supabase (row-level security, 1,100+ pgTAP assertions and 360+ Playwright tests in CI). Its AI support assistant runs on AWS Lambda with Claude on Amazon Bedrock: 7 tools over live bookings, RAG over staff-written articles, handoff to staff, 95% on a 28-case eval, all deployed as code with AWS SAM.",
         stack: [{ name: "React.js" }, { name: "Supabase" }, { name: "AWS Lambda" }, { name: "Amazon Bedrock" }, { name: "RAG" }, { name: "AWS SAM" }, { name: "GitHub Actions" }],
-        image: "/assets/work/ODS_fe.png",
+        image: "/assets/work/oops-hero.webp",
         live: "",
         caseStudy: "/work/oops",
         github: "https://github.com/cookingminh/oops-dance-studio",
@@ -47,7 +47,7 @@ const projects = [
         description:
             "Gene-annotation transfer for viral genomes, built for the Farm2Vet project at VinUniversity and now a desktop app the lab installs. A protein-first engine (tblastn lifting, scored boundary rescue, codon and annotation checks, 2–4 references per run, variant calling against the reference) behind a React + FastAPI UI, wrapped with Tauri for Windows and macOS with signed auto-updates. 99.79% coordinate accuracy over 2,917 genes from 300 GenBank records across 3 swine viruses.",
         stack: [{ name: "Python" }, { name: "FastAPI" }, { name: "React.js" }, { name: "Tauri" }, { name: "tblastn" }, { name: "NCBI Entrez" }],
-        image: "/assets/work/viralift/results.png",
+        image: "/assets/work/viralift/logo-card.png",
         live: "",
         caseStudy: "/work/viralift",
         github: "https://github.com/cookingminh/viralift",
@@ -340,14 +340,14 @@ const Work = () => {
                         >
                             {filteredProjects.map((p, index) => (
                                 <SwiperSlide key={`${p.title}-${index}`} className="w-full">
-                                    <div className="h-[480px] relative group flex justify-center items-center ">
+                                    <div className="h-[480px] relative group flex justify-center items-center px-[56px]">
                                         {/* overlay */}
                                         <div className="absolute top-0 bottom-0 w-full h-full z-10"></div>
 
                                         {/* image */}
                                         <div className="relative h-full w-full">
                                             {p.image ? (
-                                                <Image src={p.image} fill className="object-cover rounded-2xl" alt={p.title} />
+                                                <Image src={p.image} fill className={`object-cover rounded-2xl ${p.imageClass ?? ""}`} alt={p.title} />
                                             ) : (
                                                 // placeholder until a screenshot is added
                                                 <div className="h-full w-full rounded-2xl bg-[#232329] border border-white/10 flex flex-col justify-center items-center gap-4 px-10 text-center">
@@ -362,8 +362,8 @@ const Work = () => {
 
                             {/* slider buttons */}
                             <WorkSliderBtns
-                                containerStyles="flex gap-2 absolute right-0 bottom-[calc(50%_-_22px)]  z-20 w-full justify-between "
-                                btnStyles="bg-accent hover:bg-accent-hover text-primary text-[22px] w-[44px] h-[44px] flex justify-center items-center transition-all rounded-full"
+                                containerStyles="flex gap-2 absolute right-0 top-[218px] z-20 w-full justify-between pointer-events-none"
+                                btnStyles="pointer-events-auto bg-accent hover:bg-accent-hover text-primary text-[22px] w-[44px] h-[44px] flex justify-center items-center transition-all rounded-full"
                             />
                         </Swiper>
                     </div>
