@@ -4,6 +4,7 @@ import { Sheet, SheetContent, SheetTrigger } from "./ui/sheet"
 import { usePathname } from "next/navigation"
 import Link from "next/link"
 import { CiMenuFries } from "react-icons/ci"
+import { Button } from "./ui/button"
 
 const links = [
     {
@@ -21,10 +22,6 @@ const links = [
     {
         name: "work",
         path: "/work",
-    },
-    {
-        name: "contact",
-        path: "/contact",
     },
 ]
 
@@ -53,6 +50,10 @@ const MobileNav = () => {
                             </Link>
                         )
                     })}
+                    {/* same contact entry point as the desktop header */}
+                    <Link href="/contact" className="mt-4">
+                        <Button>Reach Out</Button>
+                    </Link>
                 </nav>
             </SheetContent>
         </Sheet>

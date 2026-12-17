@@ -14,6 +14,7 @@ import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@/comp
 import Link from "next/link"
 import Image from "next/image"
 import WorkSliderBtns from "@/components/ui/WorkSliderBtns"
+import { useIntroDelay } from "@/lib/intro"
 
 const projects = [
     {
@@ -40,14 +41,15 @@ const projects = [
         github: "",
     },
     {
-        type: "Bioinformatics",
+        type: ["Bioinformatics", "Software Engineering"],
         category: "research",
         title: "ViraLift",
         description:
-            "Reference-guided viral annotation-transfer tool for the Farm2Vet project. A Python pipeline (NCBI Entrez crawler, protein-guided tblastn lifting with 8 boundary-rescue mechanisms) with an LLM-assisted, human-in-the-loop gene-alias step. Reached 99.75–99.83% coordinate accuracy across 3 swine viruses (~2,900 genes), matching or outperforming LiftOn, Liftoff and GATU.",
-        stack: [{ name: "Python" }, { name: "NCBI Entrez" }, { name: "tblastn" }, { name: "LLM" }, { name: "Streamlit" }, { name: "Docker" }],
-        image: "",
+            "Gene-annotation transfer for viral genomes, built for the Farm2Vet project at VinUniversity and now a desktop app the lab installs. A protein-first engine (tblastn lifting, scored boundary rescue, codon and annotation checks, 2–4 references per run, variant calling against the reference) behind a React + FastAPI UI, wrapped with Tauri for Windows and macOS with signed auto-updates. 99.79% coordinate accuracy over 2,917 genes from 300 GenBank records across 3 swine viruses.",
+        stack: [{ name: "Python" }, { name: "FastAPI" }, { name: "React.js" }, { name: "Tauri" }, { name: "tblastn" }, { name: "NCBI Entrez" }],
+        image: "/assets/work/viralift/results.png",
         live: "",
+        caseStudy: "/work/viralift",
         github: "https://github.com/cookingminh/viralift",
     },
     {
@@ -138,6 +140,8 @@ const projects = [
 ]
 
 const Work = () => {
+    const introDelay = useIntroDelay(1.5)
+
     // dropdown filter
     const [selectedType, setSelectedType] = useState("All")
 
@@ -180,7 +184,7 @@ const Work = () => {
     return (
         <motion.section
             initial={{ opacity: 0 }}
-            animate={{ opacity: 1, transition: { delay: 1.5, duration: 0.4, ease: "easeIn" } }}
+            animate={{ opacity: 1, transition: { delay: introDelay, duration: 0.4, ease: "easeIn" } }}
             className="min-h-[80vh] flex flex-col justify-center py-12 xl:py-0 px-3"
         >
             <div className="container mx-auto">

@@ -3,6 +3,7 @@
 import { BsArrowDownRight } from "react-icons/bs"
 import Link from "next/link"
 import { motion } from "framer-motion"
+import { useIntroDelay } from "@/lib/intro"
 
 const services = [
     {
@@ -26,6 +27,7 @@ const services = [
 ]
 
 const Services = () => {
+    const introDelay = useIntroDelay(1.5)
     return (
         <section className="min-h-[80vh] flex flex-col justify-center py-12 xl:py-0 px-3">
             <div className="container mx-auto">
@@ -33,7 +35,7 @@ const Services = () => {
                     initial={{ opacity: 0 }}
                     animate={{
                         opacity: 1,
-                        transition: { delay: 1.5, duration: 0.4, ease: "easeIn" }
+                        transition: { delay: introDelay, duration: 0.4, ease: "easeIn" }
                     }}
                     className="grid grid-cols-1 xl:grid-cols-3 gap-[60px]"
                 >

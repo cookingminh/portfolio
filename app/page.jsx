@@ -24,7 +24,7 @@ const Home = () => {
             </p>
             {/* btn and socials */}
             <div className="flex flex-col xl:flex-row items-center gap-8">
-              <Link href="/Leo-Pham-CV.pdf" target="_blank">
+              <Link href="https://docs.google.com/document/d/1NwC6C_alkD0YpDRmvpLKwWYySK8VmzBD/export?format=pdf" target="_blank">
                 <Button variant="outline" size='lg' className="uppercase flex items-center gap-2">
                   <span>Download CV</span>
                   <FiDownload className="text-xl" />

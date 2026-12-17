@@ -3,6 +3,7 @@
 import Link from "next/link"
 import { motion } from "framer-motion"
 import { BsArrowLeft, BsArrowRight, BsArrowDown, BsGithub } from "react-icons/bs"
+import { useIntroDelay } from "@/lib/intro"
 
 const REPO = "https://github.com/cookingminh/oops-dance-studio"
 
@@ -110,10 +111,11 @@ const Flow = ({ steps }) => (
 )
 
 const OopsCaseStudy = () => {
+    const introDelay = useIntroDelay(1.5)
     return (
         <motion.div
             initial={{ opacity: 0 }}
-            animate={{ opacity: 1, transition: { delay: 1.5, duration: 0.4, ease: "easeIn" } }}
+            animate={{ opacity: 1, transition: { delay: introDelay, duration: 0.4, ease: "easeIn" } }}
             className="px-3 pb-24"
         >
             <div className="container mx-auto max-w-[1100px]">

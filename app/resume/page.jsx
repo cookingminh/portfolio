@@ -16,7 +16,8 @@ import {
     SiHuggingface,
     SiApachekafka,
     SiApachespark,
-    SiStreamlit,
+    SiFastapi,
+    SiTauri,
     SiPandas,
     SiDjango,
     SiTailwindcss,
@@ -26,7 +27,7 @@ import {
 //about data
 const about = {
     title: "About me",
-    description: "Hi, I’m Leo Pham, an AI engineer in Melbourne with a Master of AI from RMIT and a Computer Engineering degree. I build full-stack products with AI agents inside them: a support assistant on AWS (Lambda, Bedrock, RAG) for a real dance studio, an LLM scholarship advisor with Stripe and GoHighLevel integrations, and benchmarked research tools for VinUniversity’s Smart Health Center, with evaluation, guardrails and least-privilege access built in.",
+    description: "Hi, I’m Leo Pham, an AI engineer in Melbourne with a Master of AI from RMIT and a Computer Engineering degree. I build full-stack products with AI agents inside them: a support assistant on AWS (Lambda, Bedrock, RAG) for a real dance studio, an LLM scholarship advisor with Stripe and GoHighLevel integrations, and a validated bioinformatics tool for VinUniversity’s Smart Health Center that now ships as a desktop app its lab uses, with evaluation, guardrails and least-privilege access built in.",
     info: [
         {
             fieldName: "Name",
@@ -99,11 +100,12 @@ const experience = {
 const education = {
     icon: '',
     title: 'My education',
-    description: 'I’m completing a Master of Artificial Intelligence at RMIT University (coursework: Deep Learning, Computational ML (HD), Data Mining (HD), AI). I hold a Bachelor of Computer Engineering from Hanoi University of Science and Technology, the top-ranked Computer Science and Engineering institution in Vietnam.',
+    description: 'I graduated from RMIT University with a Master of Artificial Intelligence with Distinction (GPA 3.5/4.0), with coursework in Deep Learning, Computational ML (HD), Data Mining (HD) and AI. I also hold a Bachelor of Computer Engineering from Hanoi University of Science and Technology, the top-ranked Computer Science and Engineering institution in Vietnam.',
     items: [
         {
             institution: 'RMIT University',
             degree: 'Master of Artificial Intelligence',
+            honours: 'Distinction · GPA 3.5/4.0',
             duration: '2025 – 11/2026'
         },
         {
@@ -168,12 +170,16 @@ const skills = {
             name: "spark streaming",
         },
         {
-            icon: <SiStreamlit />,
-            name: "streamlit",
+            icon: <SiFastapi />,
+            name: "fastapi",
         },
         {
             icon: <FaReact />,
             name: "react.js",
+        },
+        {
+            icon: <SiTauri />,
+            name: "tauri",
         },
         {
             icon: <SiSupabase />,
@@ -198,14 +204,16 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@/components/ui/tooltip"
 import { ScrollArea } from "@/components/ui/scroll-area"
 import { motion } from "framer-motion"
+import { useIntroDelay } from "@/lib/intro"
 
 const Resume = () => {
+    const introDelay = useIntroDelay(1.5)
     return (
         <motion.div
             initial={{ opacity: 0 }}
             animate={{
                 opacity: 1,
-                transition: { delay: 1.5, duration: 0.4, ease: "easeIn" }
+                transition: { delay: introDelay, duration: 0.4, ease: "easeIn" }
             }}
             className="min-h-[80vh] flex items-center justify-center py-12 xl:py-0 px-3"
         >
@@ -258,7 +266,7 @@ const Resume = () => {
                                     <ul className="grid grid-cols-1 lg:grid-cols-2 gap-[30px]">
                                         {education.items.map((item, index) => {
                                             return (
-                                                <li key={index} className="bg-[#232329] h-[184px] py-6 px-10 rounded-xl flex flex-col justify-center items-center lg:items-start gap-1">
+                                                <li key={index} className="bg-[#232329] min-h-[184px] py-6 px-10 rounded-xl flex flex-col justify-center items-center lg:items-start gap-1">
                                                     <span className="text-accent">{item.duration}</span>
                                                     <h3 className="text-xl max-w-[260px] min-h-[60px] text-center lg:text-left">{item.degree}</h3>
                                                     <div className="flex items-center gap-3">
@@ -266,6 +274,7 @@ const Resume = () => {
                                                         <span className="w-[6px] h-[6px] rounded-full bg-accent"></span>
                                                         <p className="text-white/60">{item.institution}</p>
                                                     </div>
+                                                    {item.honours && <p className="text-accent text-sm mt-1">{item.honours}</p>}
                                                 </li>
                                             )
                                         })}

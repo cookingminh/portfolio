@@ -2,15 +2,18 @@
 
 import { motion } from "framer-motion"
 import Image from "next/image"
+import { useIntroDelay } from "@/lib/intro"
 
 const Photo = () => {
+    const fadeDelay = useIntroDelay(1.5)
+    const imageDelay = useIntroDelay(1.8)
     return (
         <div className="w-full h-full relative">
             <motion.div
                 initial={{ opacity: 0 }}
                 animate={{
                     opacity: 1,
-                    transition: { delay: 1.5, duration: 0.5, ease: "easeIn" },
+                    transition: { delay: fadeDelay, duration: 0.5, ease: "easeIn" },
                 }}
             >
                 {/* Image */}
@@ -19,7 +22,7 @@ const Photo = () => {
                     initial={{ opacity: 0 }}
                     animate={{
                         opacity: 1,
-                        transition: { delay: 1.8, duration: 0.5, ease: "easeInOut" },
+                        transition: { delay: imageDelay, duration: 0.5, ease: "easeInOut" },
                     }}
                 >
                     <Image
